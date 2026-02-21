@@ -1,0 +1,9 @@
+{
+	"id": "index-search",
+	"name": "Index Search",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Fuzzy search across the curated scripture index (11,800+ entries). Quick Switcher-style modal with diacritics-aware matching.",
+	"author": "VANIWIKI",
+	"isDesktopOnly": false
+}
